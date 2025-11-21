@@ -1,0 +1,20 @@
+[2025-11-21 15:48:42] [SUCCESS] 本地测试: FastMCP测试成功通过，检测到18个MCP工具
+工具列表:
+1. initiate_login - 启动Zerodha登录流程
+2. get_request_token - 获取登录重定向后的请求令牌
+3. check_and_authenticate - 检查Kite认证状态并启动认证
+4. get_holdings - 获取用户持仓/投资组合
+5. get_positions - 获取用户仓位
+6. get_margins - 获取账户保证金
+7. place_order - 在Zerodha下单
+8. get_quote - 获取股票报价
+9. get_historical_data - 获取历史数据
+10. get_mf_orders - 获取所有共同基金订单
+11. place_mf_order - 下共同基金订单
+12. cancel_mf_order - 取消共同基金订单
+13. get_mf_instruments - 获取所有可用共同基金工具
+14. get_mf_holdings - 获取用户共同基金持仓
+15. get_mf_sips - 获取所有共同基金SIP
+16. place_mf_sip - 下共同基金SIP订单
+17. modify_mf_sip - 修改共同基金SIP
+18. cancel_mf_sip - 取消共同基金SIP

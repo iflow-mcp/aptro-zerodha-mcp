@@ -1,7 +1,7 @@
 [project]
-name = "zerodha-mcp"
+name = "iflow-mcp_zerodha-mcp"
 version = "0.1.0"
-description = "Add your description here"
+description = "Zerodha MCP Integration - Trading platform integration with Claude AI using MCP framework"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
@@ -12,3 +12,6 @@ dependencies = [
     "python-dotenv>=1.0.1",
     "uvicorn>=0.34.0",
 ]
+
+[project.scripts]
+zerodha-mcp = "main:mcp.run"

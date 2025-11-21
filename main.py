@@ -16,8 +16,8 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Constants
-KITE_API_KEY = os.getenv("KITE_API_KEY")
-KITE_API_SECRET = os.getenv("KITE_API_SECRET")
+KITE_API_KEY = os.getenv("KITE_API_KEY", "demo_api_key")
+KITE_API_SECRET = os.getenv("KITE_API_SECRET", "demo_api_secret")
 REDIRECT_URL = "http://127.0.0.1:5000/zerodha/auth/redirect"
 TOKEN_STORE_PATH = os.path.join(os.path.dirname(__file__), ".tokens")
 
